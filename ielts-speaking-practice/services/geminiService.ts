@@ -2,7 +2,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import type { QuestionData, EvaluationData } from '../types';
 
 // FIX: Per coding guidelines, API key must be sourced exclusively from process.env.API_KEY without fallbacks.
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 export const getQuestionAndVocab = async (): Promise<QuestionData> => {
     try {
