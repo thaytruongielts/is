@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Speaking Practice",
+  "description": "An application to help users practice for the IELTS speaking test. It provides questions, vocabulary, evaluates answers, and allows users to record their speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
